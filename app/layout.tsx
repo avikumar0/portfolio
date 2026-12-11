@@ -10,7 +10,7 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://avinash-kumar.vercel.app"),
+  metadataBase: new URL("https://avinashkumar.tech"),
   title: "Avinash Kumar · Full-stack developer",
   description:
     "Full-stack developer in Kolkata. Next.js, TypeScript, FastAPI, PostgreSQL. Release notes of the work so far, with measured results, live demos and source.",
