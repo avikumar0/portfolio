@@ -1,0 +1,13 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.impeccable/questions
+.impeccable/review
+
+# local design notes (kept private)
+PRODUCT.md
+DESIGN.md
+.impeccable/
+AGENTS.md
